@@ -20,5 +20,5 @@ Fastclick can be disable on elements by adding `class="needsclick"`.
 Composer looks at the URL of an embedded then determines how to load it on the page. It passes the URL through a series of regex tests and returns the first one that matches. If the URL has `.../embed/...` somewhere in the path it will create an iframe and set the `src` to the path of the boot.js.
 
 ### Solution
-Don't include `.../embed/...` in the boot.js path.
+Remove `.../embed/...` from the boot.js path.
 
