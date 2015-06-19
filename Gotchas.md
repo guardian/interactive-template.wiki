@@ -5,7 +5,7 @@ Browsers have a maximum number of concurrent connections they can make to the sa
 
 ### Solution
 * Adding `preload="none"` to `<audio>` and `<video>` elements prevents connections from being left open.
-* Another solution is serving the content of a different domains, we have interactive.guim.co.uk and visuals.guim.co.uk. Sub-domains also work, that's how YouTube does it https://r3---sn-5hn7ym7e.googlevideo.com/
+* Another solution is serving the content from a different domains. We have interactive.guim.co.uk and visuals.guim.co.uk. Sub-domains also work, that's how YouTube does it https://r3---sn-5hn7ym7e.googlevideo.com/
 
 
 ## ISSUE: Touch or tap event order not triggering as expected
